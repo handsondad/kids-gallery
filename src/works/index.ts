@@ -1,4 +1,6 @@
 import type { Work } from "../work/types.ts";
+import colorfulClayFace from "./colorful-clay-face/work.ts";
+import blueSnowBloom from "./blue-snow-bloom/work.ts";
 import clayMittens from "./clay-mittens/work.ts";
 import yellowChick from "./yellow-chick/work.ts";
 import cupMonster from "./cup-monster/work.ts";
@@ -18,7 +20,7 @@ import operaMask from "./opera-mask/work.ts";
 import clayFlower from "./clay-flower/work.ts";
 
 /** 画廊里的作品，按收进来的先后排；首页按 when.date 重新排 */
-export const WORKS: readonly Work[] = [operaMask, clayFlower, foamWreath, paperButterfly, leafLion, googlyMonsters, paperLollipop, mooncakeBunnyBag, midAutumnBunny, clayTurtle, pinkButterfly, catFan, dotChick, paperHedgehog, cupMonster, yellowChick, clayMittens];
+export const WORKS: readonly Work[] = [operaMask, clayFlower, foamWreath, paperButterfly, leafLion, googlyMonsters, paperLollipop, mooncakeBunnyBag, midAutumnBunny, clayTurtle, pinkButterfly, catFan, dotChick, paperHedgehog, cupMonster, yellowChick, clayMittens, blueSnowBloom, colorfulClayFace];
 
 export function workById(id: string): Work | undefined {
   return WORKS.find((w) => w.id === id);

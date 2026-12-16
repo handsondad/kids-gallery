@@ -1,9 +1,11 @@
 // npm run photo 生成，别手改。key 是作品 id，对应 public/works/<id>/photo.jpg 的宽高
 export const PHOTO_SIZES: Readonly<Record<string, { readonly width: number; readonly height: number }>> = {
+  "blue-snow-bloom": { width: 1200, height: 1600 },
   "cat-fan": { width: 1200, height: 1600 },
   "clay-flower": { width: 1205, height: 1190 },
   "clay-mittens": { width: 1060, height: 1600 },
   "clay-turtle": { width: 1200, height: 1600 },
+  "colorful-clay-face": { width: 1200, height: 1600 },
   "cup-monster": { width: 1080, height: 1440 },
   "dot-chick": { width: 1200, height: 1600 },
   "foam-wreath": { width: 1200, height: 1600 },
