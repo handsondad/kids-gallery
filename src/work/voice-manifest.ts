@@ -12,6 +12,7 @@ export const VOICE_CLIPS: Readonly<Record<string, { readonly hash: string; reado
   "mid-autumn-bunny": { hash: "378f1fa1", seconds: 10.06 },
   "mooncake-bunny-bag": { hash: "deee6ee6", seconds: 9.6 },
   "opera-mask": { hash: "5b7ece30", seconds: 13.99 },
+  "paper-bridge": { hash: "a133951c", seconds: 7.73 },
   "paper-butterfly": { hash: "2e9b4b48", seconds: 10.42 },
   "paper-hedgehog": { hash: "d2621751", seconds: 9.98 },
   "paper-lollipop": { hash: "19c20c7d", seconds: 10.01 },

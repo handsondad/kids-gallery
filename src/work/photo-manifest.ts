@@ -14,6 +14,7 @@ export const PHOTO_SIZES: Readonly<Record<string, { readonly width: number; read
   "mid-autumn-bunny": { width: 1200, height: 1600 },
   "mooncake-bunny-bag": { width: 1200, height: 1600 },
   "opera-mask": { width: 1071, height: 1255 },
+  "paper-bridge": { width: 1080, height: 810 },
   "paper-butterfly": { width: 1440, height: 810 },
   "paper-hedgehog": { width: 1600, height: 1200 },
   "paper-lollipop": { width: 1200, height: 1600 },
