@@ -7,6 +7,7 @@ export const PHOTO_SIZES: Readonly<Record<string, { readonly width: number; read
   "clay-turtle": { width: 1200, height: 1600 },
   "colorful-clay-face": { width: 1200, height: 1600 },
   "cup-monster": { width: 1080, height: 1440 },
+  "decorated-tree": { width: 1024, height: 768 },
   "dot-chick": { width: 1200, height: 1600 },
   "foam-wreath": { width: 1200, height: 1600 },
   "googly-monsters": { width: 1276, height: 1446 },
